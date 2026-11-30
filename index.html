@@ -1,0 +1,1959 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amir Power Solution — Solar Energy & Power Solutions | Lahore & All Pakistan</title>
+    <meta
+      name="description"
+      content="Amir Power Solution (Allama Iqbal Town & DHA Phase 6, Lahore) — Tier-1 N-Type solar installations, Inverex/Huawei/Knox inverters, LiFePO4 batteries, V1 LESCO net metering, and nationwide delivery across Pakistan."
+    />
+    <meta property="og:title" content="Amir Power Solution — Solar Energy & Power Solutions Pakistan" />
+    <meta
+      property="og:description"
+      content="4.9★ rated solar EPC company in Lahore. Explore completed solar installations, current PKR panel & battery prices, instant solar calculator, and direct WhatsApp quotes."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Outfit (Display), Plus Jakarta Sans (Body), IBM Plex Mono (Tabular Data), Noto Nastaliq Urdu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Noto+Sans+Arabic:wght@400;600;700&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS via CDN with Class-based Dark Mode -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['Outfit', 'Noto Sans Arabic', 'sans-serif'],
+              sans: ['Plus Jakarta Sans', 'Noto Sans Arabic', 'sans-serif'],
+              mono: ['IBM Plex Mono', 'monospace'],
+            },
+            colors: {
+              navy: {
+                950: '#080D1A',
+                900: '#0F172A',
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+      .text-balance {
+        text-wrap: balance;
+      }
+      .img-fallback-bg {
+        background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+      }
+      .dark .img-fallback-bg {
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased selection:bg-amber-500/20 selection:text-amber-700 dark:selection:text-amber-300">
+    <!-- ===================================================================== -->
+    <!-- 1. TOP NAVIGATION BAR (Strict 3-Zone Contract)                        -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-40 h-16 bg-white/95 dark:bg-slate-950/95 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-8">
+        <!-- Zone 1: Single-line Brand Wordmark -->
+        <a
+          href="#home"
+          class="font-display text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded"
+        >
+          Amir Power Solution
+        </a>
+
+        <!-- Zone 2: Concise Single-Line Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+          <a href="#projects" data-i18n="nav_projects" class="hover:text-slate-900 dark:hover:text-white hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0">Projects</a>
+          <a href="#catalog" data-i18n="nav_catalog" class="hover:text-slate-900 dark:hover:text-white hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0">Panels &amp; Batteries</a>
+          <a href="#calculator" data-i18n="nav_calculator" class="hover:text-slate-900 dark:hover:text-white hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0">Solar Calculator</a>
+          <a href="#reviews" data-i18n="nav_reviews" class="hover:text-slate-900 dark:hover:text-white hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0">Reviews</a>
+          <a href="#location" data-i18n="nav_location" class="hover:text-slate-900 dark:hover:text-white hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0">Location &amp; Map</a>
+        </nav>
+
+        <!-- Zone 3: Single Primary Action + Mobile Menu Trigger -->
+        <div class="flex items-center gap-3 shrink-0">
+          <a
+            href="#quote-form"
+            data-i18n="nav_cta"
+            class="px-4 py-2 text-xs sm:text-sm font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 rounded-lg transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+          >
+            Get Free Quote
+          </a>
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+            class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-900"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 px-4 py-4 space-y-2">
+        <a href="#projects" data-i18n="nav_projects" class="block py-2 text-sm font-medium text-slate-700 dark:text-slate-200">Projects</a>
+        <a href="#catalog" data-i18n="nav_catalog" class="block py-2 text-sm font-medium text-slate-700 dark:text-slate-200">Panels &amp; Batteries</a>
+        <a href="#calculator" data-i18n="nav_calculator" class="block py-2 text-sm font-medium text-slate-700 dark:text-slate-200">Solar Calculator</a>
+        <a href="#reviews" data-i18n="nav_reviews" class="block py-2 text-sm font-medium text-slate-700 dark:text-slate-200">Reviews</a>
+        <a href="#location" data-i18n="nav_location" class="block py-2 text-sm font-medium text-slate-700 dark:text-slate-200">Location &amp; Map</a>
+      </div>
+    </header>
+
+    <main id="home">
+      <!-- ===================================================================== -->
+      <!-- WORKSPACE UTILITY BAR (Language, Currency, Theme, Trust Line)         -->
+      <!-- ===================================================================== -->
+      <div class="border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600 dark:text-slate-400">
+          <!-- Unboxed Metadata Line -->
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="font-medium text-slate-800 dark:text-slate-200">Allama Iqbal Town &amp; DHA Phase 6, Lahore</span>
+            <span aria-hidden="true">·</span>
+            <span class="font-medium text-amber-700 dark:text-amber-400">4.9 / 5.0 Google Rating (900+ Reviews)</span>
+            <span aria-hidden="true">·</span>
+            <span class="font-medium text-emerald-700 dark:text-emerald-400">Nationwide Delivery All Over Pakistan</span>
+          </div>
+
+          <!-- Interactive Workspace Controls: Language, Currency, Theme -->
+          <div class="flex items-center gap-3">
+            <!-- Language Toggle -->
+            <div class="inline-flex items-center p-0.5 bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-md" role="group" aria-label="Language Selector">
+              <button
+                type="button"
+                id="lang-en"
+                class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-900 text-white dark:bg-amber-500 dark:text-slate-950 transition-colors whitespace-nowrap shrink-0"
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                id="lang-ur"
+                class="px-2.5 py-1 text-xs font-semibold rounded text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0"
+              >
+                اردو
+              </button>
+            </div>
+
+            <!-- Currency Selector -->
+            <label for="currency-select" class="sr-only">Currency</label>
+            <select
+              id="currency-select"
+              class="px-2.5 py-1 text-xs font-mono font-medium bg-white dark:bg-slate-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+            >
+              <option value="PKR">PKR ₨</option>
+              <option value="USD">USD $</option>
+              <option value="AED">AED د.إ</option>
+              <option value="GBP">GBP £</option>
+            </select>
+
+            <!-- Dark Mode Toggle -->
+            <button
+              id="theme-toggle"
+              type="button"
+              aria-label="Toggle Dark Mode"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium bg-white dark:bg-slate-950 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-800 rounded-md hover:border-slate-300 dark:hover:border-slate-700 transition-colors whitespace-nowrap shrink-0"
+            >
+              <svg id="theme-icon-sun" class="w-3.5 h-3.5 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+              <svg id="theme-icon-moon" class="w-3.5 h-3.5 block dark:hidden text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+              <span id="theme-label">Dark</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================================================================== -->
+      <!-- 2. HERO SECTION                                                       -->
+      <!-- ===================================================================== -->
+      <section class="py-10 sm:py-14 lg:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+            <!-- Hero Left Column -->
+            <div class="lg:col-span-6 flex flex-col justify-center">
+              <p class="text-xs sm:text-sm font-medium text-amber-700 dark:text-amber-400 mb-3">
+                V1 Category Net-Metering Consultant · Plot 396-A, Huma Block, Lahore
+              </p>
+
+              <h1
+                data-i18n="hero_title"
+                class="font-display font-bold tracking-tight text-slate-900 dark:text-white text-balance leading-[1.12] mb-5"
+                style="font-size: clamp(2.15rem, 3.8vw, 3.35rem);"
+              >
+                Say Goodbye to Heavy Electricity Bills Across Pakistan
+              </h1>
+
+              <p data-i18n="hero_sub" class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-xl mb-7">
+                Engineered residential hybrid, commercial on-grid, and agricultural tube-well solar systems by Amir Power Solution. Tier-1 N-Type bifacial panels, IP65 inverters, and turnkey LESCO green meter licensing — with hardware delivery nationwide.
+              </p>
+
+              <!-- Primary & Secondary Hero CTAs -->
+              <div class="flex flex-wrap items-center gap-3 mb-7">
+                <a
+                  href="#projects"
+                  data-i18n="hero_cta_primary"
+                  class="px-5 py-3 text-sm font-semibold text-white bg-amber-600 hover:bg-amber-700 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                >
+                  Explore Completed Projects
+                </a>
+                <a
+                  href="#catalog"
+                  data-i18n="hero_cta_secondary"
+                  class="px-5 py-3 text-sm font-semibold text-slate-900 dark:text-slate-100 bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                >
+                  Check Panel &amp; Battery Prices
+                </a>
+              </div>
+
+              <!-- Direct Phone & WhatsApp Action Strip -->
+              <div class="pt-5 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+                <a
+                  href="tel:+923237833702"
+                  class="inline-flex items-center gap-2 font-mono font-semibold text-slate-900 dark:text-slate-100 hover:text-amber-600 dark:hover:text-amber-400 transition-colors"
+                >
+                  <svg class="w-4 h-4 text-amber-600 dark:text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span>+92 323 7833702</span>
+                </a>
+                <a
+                  href="https://wa.me/923237833702?text=Assalam-o-Alaikum%20Amir%20Power%20Solution%2C%20I%20would%20like%20a%20solar%20quotation."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 font-semibold text-emerald-700 dark:text-emerald-400 hover:underline underline-offset-4"
+                >
+                  <span>WhatsApp Instant Quote</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <span class="text-slate-500 dark:text-slate-400 text-xs">Mon–Sat: 11:00 AM – 9:00 PM</span>
+              </div>
+            </div>
+
+            <!-- Hero Right Column: High-Priority LCP Image -->
+            <div class="lg:col-span-6">
+              <div class="relative h-full min-h-[280px] sm:min-h-[360px] lg:min-h-[430px] rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 img-fallback-bg">
+                <img
+                  src="/src/assets/images/hero_lahore_solar_villa_1796053478269.jpg"
+                  alt="Elevated N-Type bifacial solar array installed on a luxury villa rooftop in Lahore, Pakistan"
+                  fetchpriority="high"
+                  loading="eager"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-5 sm:p-6 text-white">
+                  <p class="text-xs font-mono text-amber-300 mb-1">LAHORE · DHA PHASE 6 · ALLAMA IQBAL TOWN</p>
+                  <p class="text-sm sm:text-base font-medium text-slate-100">
+                    Turnkey 5kW to 1MWp+ Rooftop Installations with Document-Verified Tier-1 Modules
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-Width 4-Column Proof Strip Directly Below Hero Split -->
+          <div class="mt-10 grid grid-cols-2 lg:grid-cols-4 border border-slate-200 dark:border-slate-800 rounded-xl divide-y lg:divide-y-0 lg:divide-x divide-slate-200 dark:divide-slate-800 bg-slate-50 dark:bg-slate-900">
+            <div class="p-5">
+              <div class="font-mono text-xl sm:text-2xl font-semibold text-slate-900 dark:text-white tabular-nums">4.9 / 5.0</div>
+              <div class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">Google Maps Rating (900+ Reviews)</div>
+            </div>
+            <div class="p-5">
+              <div class="font-mono text-xl sm:text-2xl font-semibold text-slate-900 dark:text-white tabular-nums">1 kW – 1 MWp+</div>
+              <div class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">Home, Commercial &amp; Tube Well Systems</div>
+            </div>
+            <div class="p-5">
+              <div class="font-mono text-xl sm:text-2xl font-semibold text-emerald-700 dark:text-emerald-400 tabular-nums">V1 Licensed</div>
+              <div class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">LESCO / WAPDA Green Meter Approval</div>
+            </div>
+            <div class="p-5">
+              <div class="font-mono text-xl sm:text-2xl font-semibold text-amber-700 dark:text-amber-400 tabular-nums">All Pakistan</div>
+              <div class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">Insured Hardware Dispatch Nationwide</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================== -->
+      <!-- 3. COMPLETED SOLAR INSTALLATIONS & PROJECTS SHOWCASE (RIGHT AFTER HERO)-->
+      <!-- ===================================================================== -->
+      <section id="projects" class="py-14 sm:py-16 border-t border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+            <div>
+              <p class="text-xs font-medium text-amber-700 dark:text-amber-400 mb-2">Verified Field Portfolio · Lahore &amp; Punjab</p>
+              <h2 data-i18n="projects_title" class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white text-balance">
+                Our Completed Solar Installations &amp; Projects
+              </h2>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 max-w-2xl">
+                Every installation is built with galvanized L2 elevated structures, DC/AC surge protection, copper earthing pits, and verified Tier-1 serial numbers.
+              </p>
+            </div>
+
+            <!-- Interactive Project Category Filter -->
+            <div class="inline-flex flex-wrap items-center gap-1 p-1 bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-lg shrink-0" role="tablist" aria-label="Filter Completed Projects">
+              <button type="button" data-project-filter="all" class="project-filter-btn px-3 py-1.5 text-xs font-semibold rounded-md bg-slate-900 text-white dark:bg-amber-500 dark:text-slate-950 transition-colors whitespace-nowrap shrink-0">
+                All Projects
+              </button>
+              <button type="button" data-project-filter="residential" class="project-filter-btn px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0">
+                Residential Hybrid
+              </button>
+              <button type="button" data-project-filter="commercial" class="project-filter-btn px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0">
+                Commercial
+              </button>
+              <button type="button" data-project-filter="tubewell" class="project-filter-btn px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0">
+                Tube Well
+              </button>
+            </div>
+          </div>
+
+          <!-- Projects Grid -->
+          <div id="projects-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+            <!-- Project 1: 10kW Hybrid DHA Phase 6 -->
+            <article data-project-category="residential" class="project-card bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden flex flex-col">
+              <div class="aspect-[4/3] w-full overflow-hidden img-fallback-bg border-b border-slate-200 dark:border-slate-800">
+                <img
+                  src="/src/assets/images/project_hybrid_residential_1796053478712.jpg"
+                  alt="10kW Hybrid Solar Installation on a 1-Kanal home in DHA Phase 6 Lahore"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-2">
+                    <span class="font-semibold text-emerald-700 dark:text-emerald-400">Green Meter Active</span>
+                    <span aria-hidden="true">·</span>
+                    <span>DHA Phase 6, Lahore</span>
+                    <span aria-hidden="true">·</span>
+                    <span class="font-mono tabular-nums">10 kW Hybrid</span>
+                  </div>
+                  <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-4">
+                    10kW Hybrid Solar System — DHA Phase 6, Lahore
+                  </h3>
+
+                  <dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-sm border-t border-slate-100 dark:border-slate-800 pt-4">
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Solar Panels Installed</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">18× Longi Hi-MO 6 585W Bifacial</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Inverter Used</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">Inverex Nitrox 10kW Hybrid IP65</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Battery Backup</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">1× 5.12kWh LiFePO4 Lithium Wall Pack</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Generation &amp; Bill Savings</dt>
+                      <dd class="font-mono font-semibold text-emerald-700 dark:text-emerald-400 mt-0.5 tabular-nums">1,250+ Units/Mo · Zero Bill</dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-4">
+                  <span class="text-xs text-slate-500 dark:text-slate-400">LESCO Net Metering Approved</span>
+                  <button
+                    type="button"
+                    onclick="prefillSimilarProject('10kW Hybrid', 'Hybrid with Battery Backup', '10kW Hybrid Solar System — DHA Phase 6 (18x Longi 585W + Nitrox 10kW + 5.12kWh Lithium)')"
+                    class="px-4 py-2 text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                  >
+                    Get Quote for Similar System
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: 25kW Commercial Plaza Allama Iqbal Town -->
+            <article data-project-category="commercial" class="project-card bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden flex flex-col">
+              <div class="aspect-[4/3] w-full overflow-hidden img-fallback-bg border-b border-slate-200 dark:border-slate-800">
+                <img
+                  src="/src/assets/images/project_commercial_plaza_1796053479451.jpg"
+                  alt="25kW Commercial Rooftop Solar Power Plant in Allama Iqbal Town Lahore"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-2">
+                    <span class="font-semibold text-emerald-700 dark:text-emerald-400">3-Phase Bi-Directional</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Allama Iqbal Town, Lahore</span>
+                    <span aria-hidden="true">·</span>
+                    <span class="font-mono tabular-nums">25 kW On-Grid</span>
+                  </div>
+                  <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-4">
+                    25kW Commercial Plaza System — Allama Iqbal Town
+                  </h3>
+
+                  <dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-sm border-t border-slate-100 dark:border-slate-800 pt-4">
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Solar Panels Installed</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">44× Jinko Tiger Neo N-Type 585W</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Inverter Used</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">Huawei SUN2000-25KTL-M3 (3-Ph)</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Battery Backup</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">Grid-Tied Peak Shaving (No Battery)</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Generation &amp; Bill Savings</dt>
+                      <dd class="font-mono font-semibold text-emerald-700 dark:text-emerald-400 mt-0.5 tabular-nums">3,100+ Units/Mo · ₨ 185k+/Mo Saved</dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-4">
+                  <span class="text-xs text-slate-500 dark:text-slate-400">Commercial Tariff Offset</span>
+                  <button
+                    type="button"
+                    onclick="prefillSimilarProject('20kW+ Commercial', 'On-Grid Net Metering', '25kW Commercial Plaza System — Allama Iqbal Town (44x Jinko 585W + Huawei 25kW)')"
+                    class="px-4 py-2 text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                  >
+                    Get Quote for Similar System
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: 20kW Agricultural Tube Well Solar -->
+            <article data-project-category="tubewell" class="project-card bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden flex flex-col">
+              <div class="aspect-[4/3] w-full overflow-hidden img-fallback-bg border-b border-slate-200 dark:border-slate-800">
+                <img
+                  src="/src/assets/images/project_tubewell_agri_1796053480567.jpg"
+                  alt="20kW Agricultural Solar Tube Well Pumping Installation in Punjab"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-2">
+                    <span class="font-semibold text-amber-700 dark:text-amber-400">Zero Diesel Operation</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Multan Road, Punjab</span>
+                    <span aria-hidden="true">·</span>
+                    <span class="font-mono tabular-nums">20 kW VFD Pumping</span>
+                  </div>
+                  <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-4">
+                    20kW Agricultural Tube Well Solar — Multan Road
+                  </h3>
+
+                  <dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-sm border-t border-slate-100 dark:border-slate-800 pt-4">
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Solar Panels Installed</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">34× Canadian Solar TOPBiHiKu6 590W</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Drive / Inverter Used</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">INVT 22kW Solar Pump VFD Drive</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Battery Backup</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">Direct Solar Pumping (Off-Grid)</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Output &amp; Savings</dt>
+                      <dd class="font-mono font-semibold text-emerald-700 dark:text-emerald-400 mt-0.5 tabular-nums">8 Hrs/Day · ₨ 240k/Mo Diesel Saved</dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-4">
+                  <span class="text-xs text-slate-500 dark:text-slate-400">Heavy-Duty Wind-Braced Structure</span>
+                  <button
+                    type="button"
+                    onclick="prefillSimilarProject('20kW+ Commercial', 'Agricultural Tube Well Solar', '20kW Agricultural Tube Well Solar — Multan Road (34x Canadian 590W + 22kW VFD)')"
+                    class="px-4 py-2 text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                  >
+                    Get Quote for Similar System
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: 15kW Net-Metered Villa EME Society (Bespoke Engineering Blueprint Visual) -->
+            <article data-project-category="residential" class="project-card bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden flex flex-col">
+              <div class="aspect-[4/3] w-full bg-slate-900 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between relative overflow-hidden">
+                <!-- Technical Solar Elevation SVG Schematic (Unique Visual, Zero Duplicate Image) -->
+                <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+                  <span>SYSTEM BLUEPRINT · EME SOCIETY LAHORE</span>
+                  <span class="text-emerald-400">15.2 kWp DC / 15 kW AC</span>
+                </div>
+                <svg viewBox="0 0 480 220" class="w-full h-auto my-2" aria-label="15kW Hybrid System Wiring and Array Blueprint">
+                  <defs>
+                    <pattern id="grid15" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(148,163,184,0.12)" stroke-width="1" />
+                    </pattern>
+                  </defs>
+                  <rect width="480" height="220" fill="url(#grid15)" rx="8" />
+                  <!-- Solar Array Strings -->
+                  <g stroke="#F59E0B" stroke-width="1.5" fill="#1E293B">
+                    <rect x="24" y="24" width="120" height="58" rx="4" />
+                    <rect x="156" y="24" width="120" height="58" rx="4" />
+                    <line x1="64" y1="24" x2="64" y2="82" stroke="#334155" />
+                    <line x1="104" y1="24" x2="104" y2="82" stroke="#334155" />
+                    <line x1="196" y1="24" x2="196" y2="82" stroke="#334155" />
+                    <line x1="236" y1="24" x2="236" y2="82" stroke="#334155" />
+                  </g>
+                  <text x="84" y="57" text-anchor="middle" fill="#F8FAFC" font-size="11" font-family="IBM Plex Mono">STRING A · 13× 585W</text>
+                  <text x="216" y="57" text-anchor="middle" fill="#F8FAFC" font-size="11" font-family="IBM Plex Mono">STRING B · 13× 585W</text>
+                  <!-- DC SPD to Inverter -->
+                  <path d="M 84 82 L 84 115 L 220 115 L 220 132" fill="none" stroke="#F59E0B" stroke-width="2" />
+                  <path d="M 216 82 L 216 115" fill="none" stroke="#F59E0B" stroke-width="2" />
+                  <!-- Inverter -->
+                  <rect x="175" y="132" width="130" height="62" rx="6" fill="#0F172A" stroke="#10B981" stroke-width="2" />
+                  <text x="240" y="158" text-anchor="middle" fill="#10B981" font-size="11" font-family="IBM Plex Mono">NITROX 15kW IP65</text>
+                  <text x="240" y="176" text-anchor="middle" fill="#CBD5E1" font-size="10" font-family="IBM Plex Mono">3-PHASE HYBRID</text>
+                  <!-- Battery Bank -->
+                  <path d="M 305 163 L 348 163" fill="none" stroke="#38BDF8" stroke-width="2" />
+                  <rect x="348" y="132" width="110" height="62" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" />
+                  <text x="403" y="158" text-anchor="middle" fill="#38BDF8" font-size="11" font-family="IBM Plex Mono">10.24 kWh LiFePO4</text>
+                  <text x="403" y="176" text-anchor="middle" fill="#CBD5E1" font-size="10" font-family="IBM Plex Mono">2× 5.12kWh BANK</text>
+                  <!-- Green Meter -->
+                  <path d="M 175 163 L 130 163" fill="none" stroke="#10B981" stroke-width="2" />
+                  <rect x="24" y="136" width="106" height="54" rx="6" fill="#0F172A" stroke="#10B981" stroke-width="1.5" />
+                  <text x="77" y="160" text-anchor="middle" fill="#10B981" font-size="10" font-family="IBM Plex Mono">LESCO GREEN METER</text>
+                  <text x="77" y="176" text-anchor="middle" fill="#CBD5E1" font-size="10" font-family="IBM Plex Mono">BI-DIRECTIONAL</text>
+                </svg>
+                <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+                  <span>DUAL COPPER EARTHING · DC/AC SPD</span>
+                  <span>4× INVERTER ACs SUPPORTED</span>
+                </div>
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-2">
+                    <span class="font-semibold text-emerald-700 dark:text-emerald-400">Green Meter Approved</span>
+                    <span aria-hidden="true">·</span>
+                    <span>EME Society, Canal Bank Lahore</span>
+                    <span aria-hidden="true">·</span>
+                    <span class="font-mono tabular-nums">15 kW 3-Phase Hybrid</span>
+                  </div>
+                  <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-4">
+                    15kW Net-Metered Villa System — EME Society, Lahore
+                  </h3>
+
+                  <dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-sm border-t border-slate-100 dark:border-slate-800 pt-4">
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Solar Panels Installed</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">26× Jinko Tiger Neo 585W Bifacial</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Inverter Used</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">Inverex Nitrox 15kW 3-Phase IP65</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Battery Backup</dt>
+                      <dd class="font-medium text-slate-900 dark:text-slate-100 mt-0.5">2× 5.12kWh (10.24kWh) LiFePO4 Bank</dd>
+                    </div>
+                    <div>
+                      <dt class="text-xs text-slate-500 dark:text-slate-400">Generation &amp; Bill Savings</dt>
+                      <dd class="font-mono font-semibold text-emerald-700 dark:text-emerald-400 mt-0.5 tabular-nums">1,850+ Units/Mo · Zero Bill</dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-4">
+                  <span class="text-xs text-slate-500 dark:text-slate-400">Whole-Home Uninterrupted Backup</span>
+                  <button
+                    type="button"
+                    onclick="prefillSimilarProject('15kW', 'Hybrid with Battery Backup', '15kW Net-Metered Villa System — EME Society (26x Jinko 585W + Nitrox 15kW + 10.24kWh Lithium)')"
+                    class="px-4 py-2 text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                  >
+                    Get Quote for Similar System
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================== -->
+      <!-- 4. SOLAR PANELS, INVERTERS & BATTERIES STORE (ALL PAKISTAN DELIVERY)  -->
+      <!-- ===================================================================== -->
+      <section id="catalog" class="py-14 sm:py-16 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+            <div>
+              <p class="text-xs font-medium text-emerald-700 dark:text-emerald-400 mb-2">
+                Nationwide Delivery All Over Pakistan · Document-Verified Tier-1 Stock
+              </p>
+              <h2 data-i18n="catalog_title" class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white text-balance">
+                Solar Panels, Inverters &amp; Batteries Store
+              </h2>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 max-w-2xl">
+                Transparent Pakistani market rates in PKR (or USD/AED/GBP). Order individual A-Grade verified components or complete turnkey kits with insured nationwide cargo dispatch.
+              </p>
+            </div>
+
+            <!-- Search Box -->
+            <div class="w-full lg:w-72 shrink-0">
+              <label for="catalog-search" class="sr-only">Search solar products</label>
+              <input
+                id="catalog-search"
+                type="search"
+                placeholder="Search Jinko, Longi, Inverex, Lithium..."
+                class="w-full px-3.5 py-2 text-sm bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+              />
+            </div>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="mb-8 overflow-x-auto pb-1">
+            <div class="inline-flex items-center gap-1 p-1 bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg" role="tablist" aria-label="Product Categories">
+              <button type="button" data-cat="all" class="cat-tab px-3.5 py-2 text-xs font-semibold rounded-md bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm transition-colors whitespace-nowrap shrink-0">
+                All Products
+              </button>
+              <button type="button" data-cat="panels" class="cat-tab px-3.5 py-2 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0">
+                Solar Panels
+              </button>
+              <button type="button" data-cat="inverters" class="cat-tab px-3.5 py-2 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0">
+                Hybrid &amp; On-Grid Inverters
+              </button>
+              <button type="button" data-cat="batteries" class="cat-tab px-3.5 py-2 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0">
+                Lithium &amp; Tubular Batteries
+              </button>
+              <button type="button" data-cat="packages" class="cat-tab px-3.5 py-2 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0">
+                Complete Packages
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Grid (Rendered Dynamically from Authentic Pakistani Market Catalog) -->
+          <div id="catalog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+          <!-- Empty Search State -->
+          <div id="catalog-empty" class="hidden py-12 text-center border border-dashed border-slate-300 dark:border-slate-700 rounded-xl">
+            <p class="text-sm font-medium text-slate-700 dark:text-slate-300">No solar hardware matched your search filter.</p>
+            <button
+              type="button"
+              onclick="resetCatalogFilters()"
+              class="mt-3 px-4 py-2 text-xs font-semibold text-white bg-slate-900 dark:bg-amber-500 dark:text-slate-950 rounded-lg"
+            >
+              Show All Solar Products
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================== -->
+      <!-- 5. INTERACTIVE SOLAR CALCULATOR & 4-STEP NET METERING PROCESS         -->
+      <!-- ===================================================================== -->
+      <section id="calculator" class="py-14 sm:py-16 border-t border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            <!-- Left: Interactive Solar System & Bill Savings Calculator -->
+            <div class="lg:col-span-7 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 sm:p-8">
+              <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+                <div>
+                  <p class="text-xs font-medium text-amber-700 dark:text-amber-400 mb-1">Instant Sizing Estimator</p>
+                  <h2 data-i18n="calc_title" class="font-display text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+                    Solar System &amp; Bill Savings Calculator
+                  </h2>
+                </div>
+
+                <!-- Calculator Mode Switch -->
+                <div class="inline-flex p-1 bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-lg" role="group" aria-label="Calculator Mode">
+                  <button
+                    type="button"
+                    id="calc-mode-bill"
+                    class="px-3 py-1.5 text-xs font-semibold rounded-md bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm whitespace-nowrap shrink-0"
+                  >
+                    By Monthly Bill
+                  </button>
+                  <button
+                    type="button"
+                    id="calc-mode-appliances"
+                    class="px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white whitespace-nowrap shrink-0"
+                  >
+                    By Appliances
+                  </button>
+                </div>
+              </div>
+
+              <!-- Mode 1: By Monthly Bill (PKR) -->
+              <div id="calc-panel-bill" class="space-y-5">
+                <div>
+                  <div class="flex items-center justify-between text-sm mb-2">
+                    <label for="bill-range" class="font-medium text-slate-700 dark:text-slate-300">Average Summer Electricity Bill (PKR)</label>
+                    <span id="bill-display" class="font-mono font-semibold text-slate-900 dark:text-white tabular-nums">₨ 65,000 / mo</span>
+                  </div>
+                  <input
+                    id="bill-range"
+                    type="range"
+                    min="15000"
+                    max="250000"
+                    step="5000"
+                    value="65000"
+                    class="w-full accent-amber-600 cursor-pointer"
+                  />
+                  <div class="flex justify-between text-xs font-mono text-slate-400 mt-1 tabular-nums">
+                    <span>₨ 15,000</span>
+                    <span>₨ 75,000</span>
+                    <span>₨ 150,000</span>
+                    <span>₨ 250,000+</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="calc-system-pref" class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1.5">Preferred Architecture</label>
+                    <select
+                      id="calc-system-pref"
+                      class="w-full px-3 py-2 text-sm bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 rounded-lg"
+                    >
+                      <option value="hybrid">Hybrid (Net Metering + Battery Backup)</option>
+                      <option value="ongrid">On-Grid (Net Metering Only — Fastest ROI)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="calc-tariff" class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1.5">Electricity Unit Rate (LESCO/DISCO)</label>
+                    <select
+                      id="calc-tariff"
+                      class="w-full px-3 py-2 text-sm bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 rounded-lg font-mono"
+                    >
+                      <option value="55">₨ 55 / Unit (Residential Protected/High Slab)</option>
+                      <option value="65" selected>₨ 65 / Unit (Standard Peak + Taxes)</option>
+                      <option value="72">₨ 72 / Unit (Commercial / High Slab)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mode 2: By Home Appliances -->
+              <div id="calc-panel-appliances" class="hidden space-y-4">
+                <p class="text-xs text-slate-500 dark:text-slate-400">Select the appliances you want to run simultaneously during daytime &amp; evening backup:</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="flex items-center justify-between p-3 border border-slate-200 dark:border-slate-800 rounded-lg">
+                    <div>
+                      <div class="text-sm font-medium text-slate-900 dark:text-white">1.5-Ton Inverter AC</div>
+                      <div class="text-xs text-slate-500 dark:text-slate-400 font-mono">~1,600W avg</div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <button type="button" onclick="stepAppliance('ac', -1)" class="w-8 h-8 rounded border border-slate-200 dark:border-slate-700 font-mono text-sm hover:bg-slate-100 dark:hover:bg-slate-800">-</button>
+                      <span id="app-ac" class="w-6 text-center font-mono font-semibold tabular-nums">2</span>
+                      <button type="button" onclick="stepAppliance('ac', 1)" class="w-8 h-8 rounded border border-slate-200 dark:border-slate-700 font-mono text-sm hover:bg-slate-100 dark:hover:bg-slate-800">+</button>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between p-3 border border-slate-200 dark:border-slate-800 rounded-lg">
+                    <div>
+                      <div class="text-sm font-medium text-slate-900 dark:text-white">Ceiling Fans</div>
+                      <div class="text-xs text-slate-500 dark:text-slate-400 font-mono">~75W each</div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <button type="button" onclick="stepAppliance('fans', -1)" class="w-8 h-8 rounded border border-slate-200 dark:border-slate-700 font-mono text-sm hover:bg-slate-100 dark:hover:bg-slate-800">-</button>
+                      <span id="app-fans" class="w-6 text-center font-mono font-semibold tabular-nums">6</span>
+                      <button type="button" onclick="stepAppliance('fans', 1)" class="w-8 h-8 rounded border border-slate-200 dark:border-slate-700 font-mono text-sm hover:bg-slate-100 dark:hover:bg-slate-800">+</button>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between p-3 border border-slate-200 dark:border-slate-800 rounded-lg">
+                    <div>
+                      <div class="text-sm font-medium text-slate-900 dark:text-white">Inverter Refrigerator</div>
+                      <div class="text-xs text-slate-500 dark:text-slate-400 font-mono">~250W each</div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <button type="button" onclick="stepAppliance('fridge', -1)" class="w-8 h-8 rounded border border-slate-200 dark:border-slate-700 font-mono text-sm hover:bg-slate-100 dark:hover:bg-slate-800">-</button>
+                      <span id="app-fridge" class="w-6 text-center font-mono font-semibold tabular-nums">1</span>
+                      <button type="button" onclick="stepAppliance('fridge', 1)" class="w-8 h-8 rounded border border-slate-200 dark:border-slate-700 font-mono text-sm hover:bg-slate-100 dark:hover:bg-slate-800">+</button>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between p-3 border border-slate-200 dark:border-slate-800 rounded-lg">
+                    <div>
+                      <div class="text-sm font-medium text-slate-900 dark:text-white">Water Motor (1 HP)</div>
+                      <div class="text-xs text-slate-500 dark:text-slate-400 font-mono">~800W intermittent</div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <button type="button" onclick="stepAppliance('motor', -1)" class="w-8 h-8 rounded border border-slate-200 dark:border-slate-700 font-mono text-sm hover:bg-slate-100 dark:hover:bg-slate-800">-</button>
+                      <span id="app-motor" class="w-6 text-center font-mono font-semibold tabular-nums">1</span>
+                      <button type="button" onclick="stepAppliance('motor', 1)" class="w-8 h-8 rounded border border-slate-200 dark:border-slate-700 font-mono text-sm hover:bg-slate-100 dark:hover:bg-slate-800">+</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Live Calculator Output -->
+              <div class="mt-6 pt-6 border-t border-slate-200 dark:border-slate-800">
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6">
+                  <div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400">Recommended Size</div>
+                    <div id="res-kw" class="font-display text-xl font-bold text-slate-900 dark:text-white mt-0.5 tabular-nums">10 kW</div>
+                  </div>
+                  <div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400">Panels (585W N-Type)</div>
+                    <div id="res-panels" class="font-mono text-lg font-semibold text-slate-900 dark:text-white mt-0.5 tabular-nums">18 Panels</div>
+                  </div>
+                  <div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400">Monthly Generation</div>
+                    <div id="res-units" class="font-mono text-lg font-semibold text-amber-700 dark:text-amber-400 mt-0.5 tabular-nums">1,250 Units</div>
+                  </div>
+                  <div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400">Est. Monthly Savings</div>
+                    <div id="res-savings" class="font-mono text-lg font-semibold text-emerald-700 dark:text-emerald-400 mt-0.5 tabular-nums">₨ 81,250</div>
+                  </div>
+                </div>
+
+                <div class="p-4 bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-lg text-sm mb-6">
+                  <div class="font-semibold text-slate-900 dark:text-white mb-1">Recommended Hardware Configuration</div>
+                  <div id="res-hardware" class="text-slate-600 dark:text-slate-300">
+                    18× Jinko/Longi 585W N-Type Bifacial + Inverex Nitrox 10kW Hybrid IP65 + 1× 5.12kWh LiFePO4 Battery · Est. Payback: 2.5 Years
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3">
+                  <a
+                    id="calc-whatsapp-btn"
+                    href="https://wa.me/923237833702"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="px-5 py-2.5 text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                  >
+                    Get Exact Quote on WhatsApp
+                  </a>
+                  <button
+                    type="button"
+                    onclick="applyCalculatorToForm()"
+                    class="px-5 py-2.5 text-sm font-semibold text-slate-900 dark:text-slate-100 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                  >
+                    Pre-Fill Free Survey Form
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: 4-Step Installation & V1 Net Metering Process -->
+            <div class="lg:col-span-5 space-y-5">
+              <div>
+                <p class="text-xs font-medium text-emerald-700 dark:text-emerald-400 mb-1">Turnkey Engineering Workflow</p>
+                <h3 class="font-display text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+                  From Survey to LESCO Green Meter
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 mt-1.5">
+                  Our V1 category net-metering consultancy handles structural design, safety earthing, and full DISCO paperwork end to end.
+                </p>
+              </div>
+
+              <ol class="space-y-4">
+                <li class="p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl">
+                  <div class="text-xs font-mono font-semibold text-amber-700 dark:text-amber-400 mb-1">01. On-Site Engineering Survey</div>
+                  <p class="text-sm text-slate-600 dark:text-slate-300">
+                    Roof orientation, shading check, load audit, and galvanized L2 vs. standard mounting assessment in Lahore &amp; Punjab.
+                  </p>
+                </li>
+                <li class="p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl">
+                  <div class="text-xs font-mono font-semibold text-amber-700 dark:text-amber-400 mb-1">02. Serial-Verified Tier-1 Procurement</div>
+                  <p class="text-sm text-slate-600 dark:text-slate-300">
+                    Scan barcodes on LONGi, Jinko, or Canadian Solar A-Grade documents plus official local inverter warranty cards before installation.
+                  </p>
+                </li>
+                <li class="p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl">
+                  <div class="text-xs font-mono font-semibold text-amber-700 dark:text-amber-400 mb-1">03. Certified 2–4 Day Installation</div>
+                  <p class="text-sm text-slate-600 dark:text-slate-300">
+                    UPVC/HDPE DC cabling, lightning arrestors, dual AC/DC SPDs, and separate AC/DC copper earthing bores.
+                  </p>
+                </li>
+                <li class="p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl">
+                  <div class="text-xs font-mono font-semibold text-emerald-700 dark:text-emerald-400 mb-1">04. Green Meter Activation</div>
+                  <p class="text-sm text-slate-600 dark:text-slate-300">
+                    Complete AEDB/NEPRA V1 filing with LESCO, IESCO, MEPCO, FESCO, or KE to export excess units and zero out bills.
+                  </p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================== -->
+      <!-- 6. FREE SURVEY & WHATSAPP QUOTATION FORM                              -->
+      <!-- ===================================================================== -->
+      <section id="quote-form" class="py-14 sm:py-16 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 sm:p-10">
+            <div class="mb-8">
+              <p class="text-xs font-medium text-amber-700 dark:text-amber-400 mb-1">Free Technical Consultation · Zero Obligation</p>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+                Book a Free Site Survey or Request WhatsApp Quote
+              </h2>
+              <p class="text-sm text-slate-600 dark:text-slate-300 mt-2">
+                Submit your details below. You will receive an instant confirmation summary and your specifications will open directly in WhatsApp with Amir Power Solution (+92 323 7833702).
+              </p>
+            </div>
+
+            <form id="solar-quote-form" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="q-name" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">Full Name *</label>
+                  <input
+                    id="q-name"
+                    type="text"
+                    required
+                    placeholder="e.g., Muhammad Salman"
+                    class="w-full px-3.5 py-2.5 text-sm bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+                  />
+                </div>
+                <div>
+                  <label for="q-phone" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">Phone / WhatsApp Number *</label>
+                  <input
+                    id="q-phone"
+                    type="tel"
+                    required
+                    placeholder="e.g., 0300-1234567"
+                    class="w-full px-3.5 py-2.5 text-sm font-mono bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                <div>
+                  <label for="q-city" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">City (All Pakistan) *</label>
+                  <select
+                    id="q-city"
+                    class="w-full px-3.5 py-2.5 text-sm bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+                  >
+                    <option value="Lahore">Lahore</option>
+                    <option value="Islamabad / Rawalpindi">Islamabad / Rawalpindi</option>
+                    <option value="Karachi">Karachi</option>
+                    <option value="Multan">Multan</option>
+                    <option value="Faisalabad">Faisalabad</option>
+                    <option value="Gujranwala">Gujranwala</option>
+                    <option value="Sialkot">Sialkot</option>
+                    <option value="Burewala / Vehari">Burewala / Vehari</option>
+                    <option value="Sahiwal">Sahiwal</option>
+                    <option value="Bahawalpur">Bahawalpur</option>
+                    <option value="Peshawar">Peshawar</option>
+                    <option value="Other City in Pakistan">Other City in Pakistan</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="q-type" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">System Type *</label>
+                  <select
+                    id="q-type"
+                    class="w-full px-3.5 py-2.5 text-sm bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+                  >
+                    <option value="Hybrid with Battery Backup">Hybrid with Battery Backup</option>
+                    <option value="On-Grid Net Metering">On-Grid Net Metering</option>
+                    <option value="Agricultural Tube Well Solar">Agricultural Tube Well Solar</option>
+                    <option value="Products Delivery Only">Products Delivery Only</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="q-size" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">System Capacity *</label>
+                  <select
+                    id="q-size"
+                    class="w-full px-3.5 py-2.5 text-sm bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+                  >
+                    <option value="5kW">5 kW System</option>
+                    <option value="8kW">8 kW System</option>
+                    <option value="10kW Hybrid" selected>10 kW System</option>
+                    <option value="15kW">15 kW System</option>
+                    <option value="20kW+ Commercial">20 kW+ Commercial / Industrial</option>
+                    <option value="Hardware Only">Individual Panels / Inverter / Battery</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="q-notes" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">Roof / Bill Details or Reference Project (Optional)</label>
+                <textarea
+                  id="q-notes"
+                  rows="3"
+                  placeholder="e.g., 10 Marla house in Allama Iqbal Town, monthly bill ~₨ 65,000, need L2 elevated structure."
+                  class="w-full px-3.5 py-2.5 text-sm bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+                ></textarea>
+              </div>
+
+              <!-- Validation Error Message -->
+              <p id="form-error" class="hidden text-sm font-medium text-red-600 dark:text-red-400" role="alert"></p>
+
+              <!-- Form Submit Actions -->
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                <button
+                  type="submit"
+                  class="px-6 py-3 text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                >
+                  Confirm &amp; Open WhatsApp Quote
+                </button>
+                <span class="text-xs text-slate-500 dark:text-slate-400">
+                  Direct Engineer Line: <a href="tel:+923237833702" class="font-mono font-semibold text-slate-800 dark:text-slate-200 hover:underline">+92 323 7833702</a>
+                </span>
+              </div>
+            </form>
+
+            <!-- Submission Confirmation State -->
+            <div id="form-confirmation" class="hidden mt-6 p-5 bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 rounded-lg">
+              <div class="font-semibold text-emerald-900 dark:text-emerald-200 mb-1">
+                Quotation Request Prepared — Reference #<span id="conf-ref" class="font-mono"></span>
+              </div>
+              <p class="text-sm text-emerald-800 dark:text-emerald-300 mb-3" id="conf-summary"></p>
+              <a
+                id="conf-wa-link"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg"
+              >
+                Open WhatsApp Chat Now →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================== -->
+      <!-- 7. VERIFIED GOOGLE RATING & CLIENT TESTIMONIALS                       -->
+      <!-- ===================================================================== -->
+      <section id="reviews" class="py-14 sm:py-16 border-t border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+              <p class="text-xs font-medium text-amber-700 dark:text-amber-400 mb-2">4.9 / 5.0 Stars · 900+ Reviews on Google Maps</p>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+                What Lahore &amp; Punjab Clients Say
+              </h2>
+            </div>
+            <a
+              href="https://maps.app.goo.gl/7BwJbG31e37wXfaL8"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-sm font-semibold text-slate-900 dark:text-amber-400 hover:underline underline-offset-4 whitespace-nowrap shrink-0"
+            >
+              View Google Maps Profile →
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Review 1 -->
+            <article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-amber-500 text-sm mb-3" aria-label="5 out of 5 stars">
+                  <span>★★★★★</span>
+                  <span class="text-xs font-mono text-slate-400">10kW Hybrid</span>
+                </div>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+                  "My monthly LESCO bill dropped from ₨ 78,000 to negative credit within the first cycle. Their team showed original Longi barcode documents before mounting and finished the L2 structure in 3 days."
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+                <div class="w-10 h-10 rounded-full bg-slate-900 dark:bg-amber-500 text-white dark:text-slate-950 font-display font-bold text-sm flex items-center justify-center shrink-0">
+                  MA
+                </div>
+                <div>
+                  <div class="text-sm font-semibold text-slate-900 dark:text-white">Muhammad Aslam</div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400">Huma Block, Allama Iqbal Town</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Review 2 -->
+            <article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-amber-500 text-sm mb-3" aria-label="5 out of 5 stars">
+                  <span>★★★★★</span>
+                  <span class="text-xs font-mono text-slate-400">15kW + Lithium</span>
+                </div>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+                  "Amir Power Solution handled our entire DHA Phase 6 hybrid setup and V1 net-metering file. Neat earthing and breaker box labeling—zero outages and smooth battery backup."
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+                <div class="w-10 h-10 rounded-full bg-emerald-700 text-white font-display font-bold text-sm flex items-center justify-center shrink-0">
+                  SH
+                </div>
+                <div>
+                  <div class="text-sm font-semibold text-slate-900 dark:text-white">Salman Haider</div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400">DHA Phase 6, Lahore</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Review 3 -->
+            <article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-amber-500 text-sm mb-3" aria-label="5 out of 5 stars">
+                  <span>★★★★★</span>
+                  <span class="text-xs font-mono text-slate-400">25kW Commercial</span>
+                </div>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+                  "Installed 25kW on-grid with Huawei inverter for our diagnostic center. Monthly electricity expense fell by over ₨ 180,000. Honest market pricing and fast post-sale support."
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+                <div class="w-10 h-10 rounded-full bg-amber-600 text-white font-display font-bold text-sm flex items-center justify-center shrink-0">
+                  FK
+                </div>
+                <div>
+                  <div class="text-sm font-semibold text-slate-900 dark:text-white">Dr. Faisal Khawaja</div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400">Multan Road Plaza, Lahore</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Review 4 -->
+            <article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-amber-500 text-sm mb-3" aria-label="5 out of 5 stars">
+                  <span>★★★★★</span>
+                  <span class="text-xs font-mono text-slate-400">Cargo Delivery</span>
+                </div>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+                  "Ordered 16 Jinko 585W N-Type panels and an Inverex Nitrox inverter for our farmhouse near Burewala. Wooden pallet packing arrived safely within 48 hours with warranty cards."
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+                <div class="w-10 h-10 rounded-full bg-slate-700 text-white font-display font-bold text-sm flex items-center justify-center shrink-0">
+                  ZR
+                </div>
+                <div>
+                  <div class="text-sm font-semibold text-slate-900 dark:text-white">Zafar Raza</div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400">Burewala, Vehari District</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================== -->
+      <!-- 8. INTERACTIVE GOOGLE MAPS LOCATION, OFFICE HOURS & WAREHOUSE         -->
+      <!-- ===================================================================== -->
+      <section id="location" class="py-14 sm:py-16 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="mb-8">
+            <p class="text-xs font-medium text-amber-700 dark:text-amber-400 mb-2">Verified Google Maps Business Listing</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Visit Our Office &amp; Warehouse in Lahore
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            <!-- Embedded Google Maps Iframe -->
+            <div class="lg:col-span-7 min-h-[340px] lg:min-h-[440px] rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900">
+              <iframe
+                title="Amir Power Solution Google Maps Location — Plot 396-A Huma Block Allama Iqbal Town Lahore"
+                src="https://maps.google.com/maps?q=31.5246776,74.2862544+(Amir+Power+Solution)&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="100%"
+                style="border: 0; min-height: 360px;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <!-- Office Info Card -->
+            <div class="lg:col-span-5 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 sm:p-8 flex flex-col justify-between">
+              <div class="space-y-5">
+                <div>
+                  <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">Amir Power Solution</h3>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Solar Energy Equipment Supplier &amp; V1 Net-Metering EPC</p>
+                </div>
+
+                <div class="space-y-3 text-sm border-t border-slate-200 dark:border-slate-800 pt-4">
+                  <div>
+                    <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">Head Office &amp; Showroom</div>
+                    <div class="text-slate-900 dark:text-slate-100 font-medium mt-0.5">
+                      Plot 396-A, Huma Block, Allama Iqbal Town (near Awan Town, Multan Road), Lahore 54000, Punjab, Pakistan
+                    </div>
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">DHA Branch Office</div>
+                    <div class="text-slate-900 dark:text-slate-100 font-medium mt-0.5">
+                      Office #3, Shabeer Shareef Road, DHA Phase 6, Lahore
+                    </div>
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">Opening &amp; Closing Hours</div>
+                    <div class="grid grid-cols-2 gap-x-4 gap-y-1 text-xs mt-1 text-slate-700 dark:text-slate-300 font-mono">
+                      <span>Monday – Saturday</span>
+                      <span class="text-right font-semibold text-slate-900 dark:text-white">11:00 AM – 9:00 PM</span>
+                      <span>Sunday</span>
+                      <span class="text-right text-slate-500">Closed</span>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">Direct Phone &amp; WhatsApp</div>
+                    <div class="flex flex-wrap items-center gap-4 mt-1 font-mono font-semibold">
+                      <a href="tel:+923237833702" class="text-slate-900 dark:text-white hover:text-amber-600">+92 323 7833702</a>
+                      <a href="tel:+923217833309" class="text-slate-600 dark:text-slate-300 hover:text-amber-600">+92 321 7833309</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-5 border-t border-slate-200 dark:border-slate-800 space-y-2.5">
+                <a
+                  href="https://maps.app.goo.gl/7BwJbG31e37wXfaL8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 rounded-lg transition-colors"
+                >
+                  Get Directions on Google Maps →
+                </a>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <a
+                    href="tel:+923237833702"
+                    class="inline-flex items-center justify-center px-3 py-2 text-xs font-semibold text-slate-900 dark:text-slate-100 bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                  >
+                    Call Office
+                  </a>
+                  <a
+                    href="https://wa.me/923237833702?text=Assalam-o-Alaikum%20Amir%20Power%20Solution%2C%20I%20would%20like%20directions%20or%20a%20solar%20quote."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center px-3 py-2 text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg transition-colors"
+                  >
+                    WhatsApp Chat
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- FOOTER & NATIONWIDE DELIVERY DIRECTORY                                -->
+    <!-- ===================================================================== -->
+    <footer class="border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-slate-200 dark:border-slate-800">
+          <div class="md:col-span-5">
+            <div class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2">Amir Power Solution</div>
+            <p class="text-sm text-slate-600 dark:text-slate-400 max-w-md leading-relaxed">
+              Plot 396-A, Huma Block, Allama Iqbal Town, Lahore. Authorized Tier-1 solar panel, hybrid inverter, and lithium battery supplier with V1 net-metering engineering.
+            </p>
+          </div>
+          <div class="md:col-span-7">
+            <div class="text-xs font-semibold text-slate-900 dark:text-slate-200 mb-2">
+              Nationwide Hardware Delivery &amp; Solar Service Cities
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              Lahore · Karachi · Islamabad · Rawalpindi · Multan · Faisalabad · Gujranwala · Sialkot · Burewala · Vehari · Sahiwal · Bahawalpur · Rahim Yar Khan · Sargodha · Okara · Sheikhupura · Kasur · Peshawar · Quetta &amp; All Across Pakistan.
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+          <div>© <span id="footer-year"></span> Amir Power Solution. All rights reserved.</div>
+          <div class="flex items-center gap-6">
+            <button
+              type="button"
+              id="privacy-open-btn"
+              class="hover:text-slate-900 dark:hover:text-white underline underline-offset-4"
+            >
+              Privacy Policy &amp; Warranty Terms
+            </button>
+            <a href="https://amirpowersolution.com" target="_blank" rel="noopener noreferrer" class="hover:text-slate-900 dark:hover:text-white">
+              amirpowersolution.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- PRIVACY POLICY & WARRANTY TERMS MODAL                                 -->
+    <!-- ===================================================================== -->
+    <div id="privacy-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl max-w-lg w-full p-6 sm:p-8 shadow-xl">
+        <div class="flex items-center justify-between gap-4 mb-4">
+          <h3 id="privacy-modal-title" class="font-display text-xl font-bold text-slate-900 dark:text-white">
+            Privacy Policy &amp; Warranty Terms
+          </h3>
+          <button
+            type="button"
+            id="privacy-close-btn"
+            aria-label="Close Modal"
+            class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <p>
+            <strong>Customer Inquiry Data:</strong> Contact details submitted via our free survey or WhatsApp quotation form are used strictly to prepare your technical solar sizing proposal and coordinate installation or nationwide hardware delivery.
+          </p>
+          <p>
+            <strong>Tier-1 Hardware Verification:</strong> All LONGi, Jinko, and Canadian Solar panels are supplied with scannable serial documentation and manufacturer linear power warranties (25–30 years). Inverters and LiFePO4 batteries carry official distributor warranty cards.
+          </p>
+          <p>
+            <strong>Nationwide Dispatch:</strong> Orders outside Lahore are packed in reinforced wooden crates/pallets and shipped via insured cargo across Pakistan.
+          </p>
+        </div>
+        <div class="mt-6 text-right">
+          <button
+            type="button"
+            id="privacy-done-btn"
+            class="px-4 py-2 text-xs font-semibold text-white bg-slate-900 dark:bg-amber-500 dark:text-slate-950 rounded-lg"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- VANILLA JAVASCRIPT APPLICATION LOGIC                                  -->
+    <!-- ===================================================================== -->
+    <script>
+      (function () {
+        'use strict';
+
+        const WHATSAPP_NUMBER = '923237833702';
+
+        // -------------------------------------------------------------------
+        // 1. MULTI-CURRENCY ENGINE (PKR base)
+        // -------------------------------------------------------------------
+        const CURRENCIES = {
+          PKR: { symbol: '₨', rate: 1, decimals: 0 },
+          USD: { symbol: '$', rate: 1 / 278.5, decimals: 0 },
+          AED: { symbol: 'د.إ', rate: 3.6725 / 278.5, decimals: 0 },
+          GBP: { symbol: '£', rate: 0.79 / 278.5, decimals: 0 },
+        };
+        let activeCurrency = 'PKR';
+
+        function formatPrice(pkrAmount) {
+          const c = CURRENCIES[activeCurrency] || CURRENCIES.PKR;
+          const converted = Math.round(pkrAmount * c.rate);
+          return c.symbol + ' ' + converted.toLocaleString('en-US');
+        }
+
+        // -------------------------------------------------------------------
+        // 2. MULTI-LANGUAGE DICTIONARY (English / Urdu اردو)
+        // -------------------------------------------------------------------
+        const I18N = {
+          en: {
+            nav_projects: 'Projects',
+            nav_catalog: 'Panels & Batteries',
+            nav_calculator: 'Solar Calculator',
+            nav_reviews: 'Reviews',
+            nav_location: 'Location & Map',
+            nav_cta: 'Get Free Quote',
+            hero_title: 'Say Goodbye to Heavy Electricity Bills Across Pakistan',
+            hero_sub:
+              'Engineered residential hybrid, commercial on-grid, and agricultural tube-well solar systems by Amir Power Solution. Tier-1 N-Type bifacial panels, IP65 inverters, and turnkey LESCO green meter licensing — with hardware delivery nationwide.',
+            hero_cta_primary: 'Explore Completed Projects',
+            hero_cta_secondary: 'Check Panel & Battery Prices',
+            projects_title: 'Our Completed Solar Installations & Projects',
+            catalog_title: 'Solar Panels, Inverters & Batteries Store',
+            calc_title: 'Solar System & Bill Savings Calculator',
+          },
+          ur: {
+            nav_projects: 'مکمل پروجیکٹس',
+            nav_catalog: 'پینلز اور بیٹریاں',
+            nav_calculator: 'سولر کیلکولیٹر',
+            nav_reviews: 'کسٹمر ریویوز',
+            nav_location: 'دفتر و نقشہ',
+            nav_cta: 'مفت کوٹیشن لیں',
+            hero_title: 'بھاری بجلی کے بلوں کو الوداع کہیں — پورے پاکستان میں مکمل سولر حل',
+            hero_sub:
+              'عامر پاور سلوشن (علامہ اقبال ٹاؤن و ڈی ایچ اے لاہور) کی جانب سے جدید ہائبرڈ، آن گرڈ اور ٹیوب ویل سولر سسٹمز۔ ٹئیر-1 بائی فیشل پینلز، آئی پی 65 انورٹرز، لیسکو گرین میٹر اور پورے پاکستان میں ڈیلیوری۔',
+            hero_cta_primary: 'مکمل شدہ پروجیکٹس دیکھیں',
+            hero_cta_secondary: 'پینل اور بیٹری قیمتیں',
+            projects_title: 'ہمارے مکمل شدہ سولر پراجیکٹس',
+            catalog_title: 'سولر پینلز، انورٹرز اور بیٹریاں اسٹور',
+            calc_title: 'سولر سسٹم اور بل بچت کیلکولیٹر',
+          },
+        };
+        let activeLang = 'en';
+
+        function applyLanguage(lang) {
+          activeLang = lang;
+          const dict = I18N[lang] || I18N.en;
+          document.querySelectorAll('[data-i18n]').forEach((el) => {
+            const key = el.getAttribute('data-i18n');
+            if (dict[key]) el.textContent = dict[key];
+          });
+
+          const btnEn = document.getElementById('lang-en');
+          const btnUr = document.getElementById('lang-ur');
+          if (lang === 'ur') {
+            document.documentElement.setAttribute('lang', 'ur');
+            btnUr.className = 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-900 text-white dark:bg-amber-500 dark:text-slate-950 transition-colors whitespace-nowrap shrink-0';
+            btnEn.className = 'px-2.5 py-1 text-xs font-semibold rounded text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0';
+          } else {
+            document.documentElement.setAttribute('lang', 'en');
+            btnEn.className = 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-900 text-white dark:bg-amber-500 dark:text-slate-950 transition-colors whitespace-nowrap shrink-0';
+            btnUr.className = 'px-2.5 py-1 text-xs font-semibold rounded text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0';
+          }
+        }
+
+        // -------------------------------------------------------------------
+        // 3. PRODUCT CATALOG DATA (Real Pakistani Market Pricing + Zero Duplicate Images)
+        // -------------------------------------------------------------------
+        const PRODUCTS = [
+          {
+            id: 'jinko-585',
+            category: 'panels',
+            brand: 'Jinko Solar',
+            name: 'Jinko Tiger Neo N-Type 585W Bifacial',
+            spec: '22.65% Efficiency · Dual-Glass TOPCon · ~₨ 30/Watt',
+            warranty: '30-Year Linear Power Warranty',
+            pricePkr: 17550,
+            image: '/src/assets/images/product_solar_panel_n_type_1796053480742.jpg',
+            alt: 'Jinko Tiger Neo N-Type 585W Bifacial Solar Panel',
+            svgType: null,
+          },
+          {
+            id: 'longi-590',
+            category: 'panels',
+            brand: 'LONGi Solar',
+            name: 'LONGi Hi-MO 6 / Hi-MO 7 590W Bifacial',
+            spec: 'HPBC / N-Type A-Grade · Document Verified · ~₨ 31/Watt',
+            warranty: '25-Year Product & Output Warranty',
+            pricePkr: 18290,
+            image: null,
+            svgType: 'panel-longi',
+          },
+          {
+            id: 'canadian-600',
+            category: 'panels',
+            brand: 'Canadian Solar',
+            name: 'Canadian Solar TOPBiHiKu6 600W N-Type',
+            spec: 'Anti-PID N-Type Bifacial · High Heat Tolerance · ~₨ 31.5/Watt',
+            warranty: '25-Year Linear Performance Warranty',
+            pricePkr: 18900,
+            image: null,
+            svgType: 'panel-canadian',
+          },
+          {
+            id: 'inverex-10kw',
+            category: 'inverters',
+            brand: 'Inverex',
+            name: 'Inverex Nitrox 10kW Hybrid IP65 (3-Phase)',
+            spec: 'Dual MPPT · 13,000W PV Input · Smart Wi-Fi App',
+            warranty: '5-Year Official Local Warranty',
+            pricePkr: 445000,
+            image: '/src/assets/images/product_hybrid_inverter_battery_1796053481150.jpg',
+            alt: 'Inverex Nitrox Hybrid IP65 Solar Inverter and Lithium Battery Setup',
+            svgType: null,
+          },
+          {
+            id: 'knox-8kw',
+            category: 'inverters',
+            brand: 'Knox / Solis',
+            name: 'Knox Krypton 8kW Hybrid IP65 Inverter',
+            spec: 'Single-Phase Dual Output · Parallel Ready · Lithium BMS',
+            warranty: '5-Year Official Warranty',
+            pricePkr: 335000,
+            image: null,
+            svgType: 'inverter-hybrid',
+          },
+          {
+            id: 'huawei-15kw',
+            category: 'inverters',
+            brand: 'Huawei',
+            name: 'Huawei SUN2000-15KTL-M2 On-Grid (3-Phase)',
+            spec: '98.6% Max Efficiency · AI Arc Fault Protection · IP65',
+            warranty: '5-Year Official Warranty',
+            pricePkr: 385000,
+            image: null,
+            svgType: 'inverter-ongrid',
+          },
+          {
+            id: 'lithium-5kwh',
+            category: 'batteries',
+            brand: 'Inverex / Narada',
+            name: '5.12kWh (51.2V 100Ah) Wall Lithium LiFePO4',
+            spec: '6,000+ Deep Cycles · Smart BMS · Wall/Rack Mount',
+            warranty: '7-Year Replacement Warranty',
+            pricePkr: 275000,
+            image: null,
+            svgType: 'battery-lithium-5',
+          },
+          {
+            id: 'lithium-10kwh',
+            category: 'batteries',
+            brand: 'Dyness / Narada',
+            name: '10.24kWh (51.2V 200Ah) Heavy-Duty Lithium Bank',
+            spec: '6,000+ Cycles · Supports Multi-AC Backup · CAN/RS485',
+            warranty: '10-Year Design Life Warranty',
+            pricePkr: 515000,
+            image: null,
+            svgType: 'battery-lithium-10',
+          },
+          {
+            id: 'phoenix-tx2500',
+            category: 'batteries',
+            brand: 'Phoenix',
+            name: 'Phoenix TX-2500 Tall Tubular Solar Battery',
+            spec: '230Ah Deep Cycle · Low Maintenance · Heavy Plates',
+            warranty: '1-Year Official Warranty',
+            pricePkr: 72500,
+            image: null,
+            svgType: 'battery-tubular',
+          },
+          {
+            id: 'pkg-5kw',
+            category: 'packages',
+            brand: 'Amir Power EPC',
+            name: '5kW Complete Hybrid Package (Turnkey)',
+            spec: '8× 585W N-Type + 6kW IP65 Inverter + 2× Tubular + L2 Mount',
+            warranty: 'Turnkey Installation & Warranty',
+            pricePkr: 895000,
+            image: null,
+            svgType: 'pkg-5kw',
+          },
+          {
+            id: 'pkg-10kw',
+            category: 'packages',
+            brand: 'Amir Power EPC',
+            name: '10kW On-Grid Net-Metered Package',
+            spec: '18× 585W N-Type + 10kW 3-Ph Inverter + LESCO Green Meter',
+            warranty: 'Turnkey + V1 Net Metering',
+            pricePkr: 1280000,
+            image: null,
+            svgType: 'pkg-10kw',
+          },
+          {
+            id: 'pkg-15kw',
+            category: 'packages',
+            brand: 'Amir Power EPC',
+            name: '15kW Villa Hybrid + 10.24kWh Lithium Package',
+            spec: '26× 585W Bifacial + 15kW IP65 + 10.24kWh LiFePO4 + L2',
+            warranty: 'Turnkey + V1 Net Metering',
+            pricePkr: 2490000,
+            image: null,
+            svgType: 'pkg-15kw',
+          },
+        ];
+
+        function renderProductVisual(item) {
+          if (item.image) {
+            return `
+              <div class="aspect-[4/3] w-full overflow-hidden img-fallback-bg border-b border-slate-200 dark:border-slate-800">
+                <img
+                  src="${item.image}"
+                  alt="${item.alt || item.name}"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            `;
+          }
+
+          // Bespoke crisp technical SVG hardware visuals for items without duplicate .jpg
+          const labels = {
+            'panel-longi': { tag: 'LONGi HPBC / N-TYPE', spec: '590W · 144 HALF-CUT CELLS', accent: '#0EA5E9' },
+            'panel-canadian': { tag: 'CANADIAN TOPBiHiKu6', spec: '600W · BIFACIAL DUAL GLASS', accent: '#F59E0B' },
+            'inverter-hybrid': { tag: 'IP65 HYBRID INVERTER', spec: '8kW · DUAL MPPT · WIFI', accent: '#10B981' },
+            'inverter-ongrid': { tag: 'HUAWEI SUN2000 3-PH', spec: '15kW · 98.6% EFFICIENCY', accent: '#F59E0B' },
+            'battery-lithium-5': { tag: 'LiFePO4 51.2V 100Ah', spec: '5.12 kWh · 6,000+ CYCLES', accent: '#10B981' },
+            'battery-lithium-10': { tag: 'LiFePO4 51.2V 200Ah', spec: '10.24 kWh · SMART BMS', accent: '#38BDF8' },
+            'battery-tubular': { tag: 'DEEP CYCLE TUBULAR', spec: '230Ah · TX-2500 PLATE', accent: '#F59E0B' },
+            'pkg-5kw': { tag: 'TURNKEY 5kW HYBRID', spec: '8× 585W + 6kW + BACKUP', accent: '#10B981' },
+            'pkg-10kw': { tag: 'TURNKEY 10kW ON-GRID', spec: '18× 585W + GREEN METER', accent: '#F59E0B' },
+            'pkg-15kw': { tag: 'VILLA 15kW HYBRID', spec: '26× 585W + 10.24kWh LiFePO4', accent: '#38BDF8' },
+          };
+          const meta = labels[item.svgType] || { tag: item.brand, spec: 'VERIFIED HARDWARE', accent: '#F59E0B' };
+
+          return `
+            <div class="aspect-[4/3] w-full bg-slate-900 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between">
+              <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>${meta.tag}</span>
+                <span style="color:${meta.accent}">A-GRADE STOCK</span>
+              </div>
+              <svg viewBox="0 0 320 140" class="w-full h-auto" aria-hidden="true">
+                <rect x="20" y="12" width="280" height="116" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+                <line x1="20" y1="50" x2="300" y2="50" stroke="#1E293B" stroke-width="1" />
+                <line x1="20" y1="90" x2="300" y2="90" stroke="#1E293B" stroke-width="1" />
+                <line x1="113" y1="12" x2="113" y2="128" stroke="#1E293B" stroke-width="1" />
+                <line x1="206" y1="12" x2="206" y2="128" stroke="#1E293B" stroke-width="1" />
+                <rect x="34" y="24" width="64" height="92" rx="4" fill="#1E293B" stroke="${meta.accent}" stroke-width="1.5" />
+                <circle cx="66" cy="70" r="14" fill="none" stroke="${meta.accent}" stroke-width="2" />
+                <text x="195" y="64" text-anchor="middle" fill="#F8FAFC" font-size="12" font-family="IBM Plex Mono" font-weight="600">${meta.tag}</text>
+                <text x="195" y="84" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="IBM Plex Mono">${meta.spec}</text>
+              </svg>
+              <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>SERIAL DOCUMENT VERIFIED</span>
+                <span>PK DELIVERY</span>
+              </div>
+            </div>
+          `;
+        }
+
+        let activeCategory = 'all';
+        let searchQuery = '';
+
+        function renderCatalog() {
+          const grid = document.getElementById('catalog-grid');
+          const empty = document.getElementById('catalog-empty');
+          const q = searchQuery.trim().toLowerCase();
+
+          const filtered = PRODUCTS.filter((item) => {
+            const matchesCat = activeCategory === 'all' || item.category === activeCategory;
+            const matchesSearch =
+              !q ||
+              item.name.toLowerCase().includes(q) ||
+              item.brand.toLowerCase().includes(q) ||
+              item.spec.toLowerCase().includes(q);
+            return matchesCat && matchesSearch;
+          });
+
+          if (filtered.length === 0) {
+            grid.innerHTML = '';
+            empty.classList.remove('hidden');
+            return;
+          }
+
+          empty.classList.add('hidden');
+          grid.innerHTML = filtered
+            .map((item) => {
+              const formattedPrice = formatPrice(item.pricePkr);
+              const waText = encodeURIComponent(
+                `Assalam-o-Alaikum Amir Power Solution, I want to order / inquire about:\n• Product: ${item.name}\n• Listed Price: ${formattedPrice}\n• Delivery City:`
+              );
+              return `
+                <article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5">
+                  <div>
+                    ${renderProductVisual(item)}
+                    <div class="p-5">
+                      <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-1.5">
+                        <span class="font-semibold text-slate-800 dark:text-slate-200">${item.brand}</span>
+                        <span aria-hidden="true">·</span>
+                        <span class="text-emerald-700 dark:text-emerald-400 font-medium">All Pakistan Delivery</span>
+                      </div>
+                      <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white leading-snug mb-2">
+                        ${item.name}
+                      </h3>
+                      <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+                        ${item.spec}
+                      </p>
+                      <div class="text-xs text-slate-500 dark:text-slate-400">
+                        Warranty: <span class="font-medium text-slate-700 dark:text-slate-200">${item.warranty}</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="px-5 pb-5 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
+                    <div>
+                      <div class="text-[11px] text-slate-500 dark:text-slate-400">Market Price</div>
+                      <div class="font-mono text-lg font-bold text-slate-900 dark:text-white tabular-nums">${formattedPrice}</div>
+                    </div>
+                    <a
+                      href="https://wa.me/${WHATSAPP_NUMBER}?text=${waText}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="px-3.5 py-2 text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                    >
+                      Order on WhatsApp
+                    </a>
+                  </div>
+                </article>
+              `;
+            })
+            .join('');
+        }
+
+        window.resetCatalogFilters = function () {
+          activeCategory = 'all';
+          searchQuery = '';
+          document.getElementById('catalog-search').value = '';
+          document.querySelectorAll('.cat-tab').forEach((btn) => {
+            const isAll = btn.getAttribute('data-cat') === 'all';
+            btn.className = isAll
+              ? 'cat-tab px-3.5 py-2 text-xs font-semibold rounded-md bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm transition-colors whitespace-nowrap shrink-0'
+              : 'cat-tab px-3.5 py-2 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0';
+          });
+          renderCatalog();
+        };
+
+        // -------------------------------------------------------------------
+        // 4. SOLAR SYSTEM & BILL SAVINGS CALCULATOR
+        // -------------------------------------------------------------------
+        let calcMode = 'bill';
+        const appliances = { ac: 2, fans: 6, fridge: 1, motor: 1 };
+        let lastCalcResult = { kw: 10, systemType: 'Hybrid with Battery Backup' };
+
+        function updateCalculator() {
+          const tariff = Number(document.getElementById('calc-tariff').value) || 65;
+          const pref = document.getElementById('calc-system-pref').value;
+          let estimatedKw = 5;
+
+          if (calcMode === 'bill') {
+            const billPkr = Number(document.getElementById('bill-range').value) || 65000;
+            document.getElementById('bill-display').textContent = formatPrice(billPkr) + ' / mo';
+            const unitsNeeded = billPkr / tariff;
+            // ~125 units/month per kW in Lahore/Punjab average
+            estimatedKw = Math.max(3, Math.ceil(unitsNeeded / 125));
+          } else {
+            const totalWatts =
+              appliances.ac * 1600 +
+              appliances.fans * 75 +
+              appliances.fridge * 250 +
+              appliances.motor * 800;
+            estimatedKw = Math.max(3, Math.ceil((totalWatts * 1.25) / 1000));
+          }
+
+          // Snap to standard Pakistani inverter sizes: 5, 6, 8, 10, 12, 15, 20, 25, 30
+          const sizes = [5, 6, 8, 10, 12, 15, 20, 25, 30];
+          const finalKw = sizes.find((s) => s >= estimatedKw) || 30;
+          const panels = Math.ceil((finalKw * 1000) / 585);
+          const monthlyUnits = finalKw * 125;
+          const monthlySavingsPkr = monthlyUnits * tariff;
+
+          const isHybrid = pref === 'hybrid';
+          const batteryText = isHybrid
+            ? finalKw >= 12
+              ? '2× 5.12kWh LiFePO4 Battery Bank'
+              : '1× 5.12kWh LiFePO4 Lithium Battery'
+            : 'Grid-Tied Net Metering (No Battery)';
+
+          const invText = isHybrid
+            ? `Inverex Nitrox / Knox ${finalKw}kW Hybrid IP65`
+            : `Huawei / Solis ${finalKw}kW On-Grid`;
+
+          const payback = isHybrid ? '2.6 – 3.1 Years' : '2.1 – 2.5 Years';
+
+          document.getElementById('res-kw').textContent = `${finalKw} kW`;
+          document.getElementById('res-panels').textContent = `${panels} Panels`;
+          document.getElementById('res-units').textContent = `${monthlyUnits.toLocaleString()} Units`;
+          document.getElementById('res-savings').textContent = formatPrice(monthlySavingsPkr);
+          document.getElementById('res-hardware').textContent = `${panels}× Jinko/Longi 585W N-Type Bifacial + ${invText} + ${batteryText} · Est. Payback: ${payback}`;
+
+          lastCalcResult = {
+            kw: finalKw >= 20 ? '20kW+ Commercial' : finalKw >= 15 ? '15kW' : finalKw >= 10 ? '10kW Hybrid' : finalKw >= 8 ? '8kW' : '5kW',
+            systemType: isHybrid ? 'Hybrid with Battery Backup' : 'On-Grid Net Metering',
+            summary: `${finalKw}kW ${isHybrid ? 'Hybrid' : 'On-Grid'} (${panels}× 585W N-Type, est. ${monthlyUnits} units/mo)`,
+          };
+
+          const waCalcText = encodeURIComponent(
+            `Assalam-o-Alaikum Amir Power Solution, I used your Solar Calculator:\n• Recommended Size: ${finalKw} kW (${isHybrid ? 'Hybrid' : 'On-Grid'})\n• Panels: ${panels}× 585W N-Type Bifacial\n• Est. Monthly Generation: ${monthlyUnits} Units\nPlease share an exact quotation.`
+          );
+          document.getElementById('calc-whatsapp-btn').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${waCalcText}`;
+        }
+
+        window.stepAppliance = function (key, delta) {
+          appliances[key] = Math.max(0, Math.min(12, appliances[key] + delta));
+          document.getElementById('app-' + key).textContent = String(appliances[key]);
+          updateCalculator();
+        };
+
+        window.applyCalculatorToForm = function () {
+          document.getElementById('q-size').value = lastCalcResult.kw;
+          document.getElementById('q-type').value = lastCalcResult.systemType;
+          document.getElementById('q-notes').value = `Calculator Recommendation: ${lastCalcResult.summary}`;
+          document.getElementById('quote-form').scrollIntoView({ behavior: 'smooth' });
+        };
+
+        // -------------------------------------------------------------------
+        // 5. PROJECT PREFILL TO QUOTE FORM
+        // -------------------------------------------------------------------
+        window.prefillSimilarProject = function (sizeOption, systemType, projectNote) {
+          document.getElementById('q-size').value = sizeOption;
+          document.getElementById('q-type').value = systemType;
+          document.getElementById('q-notes').value = `Interested in a system similar to: ${projectNote}`;
+          document.getElementById('quote-form').scrollIntoView({ behavior: 'smooth' });
+        };
+
+        // -------------------------------------------------------------------
+        // 6. EVENT LISTENERS & INITIALIZATION
+        // -------------------------------------------------------------------
+        document.addEventListener('DOMContentLoaded', function () {
+          document.getElementById('footer-year').textContent = String(new Date().getFullYear());
+
+          // Mobile Menu Toggle
+          const mobileBtn = document.getElementById('mobile-menu-btn');
+          const mobileMenu = document.getElementById('mobile-menu');
+          mobileBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+          });
+          mobileMenu.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => {
+              mobileMenu.classList.add('hidden');
+              mobileBtn.setAttribute('aria-expanded', 'false');
+            });
+          });
+
+          // Dark Mode Toggle
+          const themeBtn = document.getElementById('theme-toggle');
+          const themeLabel = document.getElementById('theme-label');
+          themeBtn.addEventListener('click', () => {
+            const isDark = document.documentElement.classList.toggle('dark');
+            themeLabel.textContent = isDark ? 'Light' : 'Dark';
+          });
+
+          // Language Switcher
+          document.getElementById('lang-en').addEventListener('click', () => applyLanguage('en'));
+          document.getElementById('lang-ur').addEventListener('click', () => applyLanguage('ur'));
+
+          // Currency Switcher
+          document.getElementById('currency-select').addEventListener('change', (e) => {
+            activeCurrency = e.target.value;
+            renderCatalog();
+            updateCalculator();
+          });
+
+          // Project Category Filter
+          document.querySelectorAll('.project-filter-btn').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const filter = btn.getAttribute('data-project-filter');
+              document.querySelectorAll('.project-filter-btn').forEach((b) => {
+                b.className = 'project-filter-btn px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0';
+              });
+              btn.className = 'project-filter-btn px-3 py-1.5 text-xs font-semibold rounded-md bg-slate-900 text-white dark:bg-amber-500 dark:text-slate-950 transition-colors whitespace-nowrap shrink-0';
+
+              document.querySelectorAll('.project-card').forEach((card) => {
+                const cat = card.getAttribute('data-project-category');
+                card.classList.toggle('hidden', filter !== 'all' && cat !== filter);
+              });
+            });
+          });
+
+          // Catalog Filter Tabs & Search
+          document.querySelectorAll('.cat-tab').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              activeCategory = btn.getAttribute('data-cat');
+              document.querySelectorAll('.cat-tab').forEach((b) => {
+                b.className = 'cat-tab px-3.5 py-2 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0';
+              });
+              btn.className = 'cat-tab px-3.5 py-2 text-xs font-semibold rounded-md bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm transition-colors whitespace-nowrap shrink-0';
+              renderCatalog();
+            });
+          });
+          document.getElementById('catalog-search').addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            renderCatalog();
+          });
+
+          // Calculator Controls
+          document.getElementById('calc-mode-bill').addEventListener('click', () => {
+            calcMode = 'bill';
+            document.getElementById('calc-panel-bill').classList.remove('hidden');
+            document.getElementById('calc-panel-appliances').classList.add('hidden');
+            document.getElementById('calc-mode-bill').className = 'px-3 py-1.5 text-xs font-semibold rounded-md bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm whitespace-nowrap shrink-0';
+            document.getElementById('calc-mode-appliances').className = 'px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white whitespace-nowrap shrink-0';
+            updateCalculator();
+          });
+          document.getElementById('calc-mode-appliances').addEventListener('click', () => {
+            calcMode = 'appliances';
+            document.getElementById('calc-panel-appliances').classList.remove('hidden');
+            document.getElementById('calc-panel-bill').classList.add('hidden');
+            document.getElementById('calc-mode-appliances').className = 'px-3 py-1.5 text-xs font-semibold rounded-md bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm whitespace-nowrap shrink-0';
+            document.getElementById('calc-mode-bill').className = 'px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white whitespace-nowrap shrink-0';
+            updateCalculator();
+          });
+          document.getElementById('bill-range').addEventListener('input', updateCalculator);
+          document.getElementById('calc-system-pref').addEventListener('change', updateCalculator);
+          document.getElementById('calc-tariff').addEventListener('change', updateCalculator);
+
+          // Survey & WhatsApp Quote Form Validation & Submission
+          const quoteForm = document.getElementById('solar-quote-form');
+          quoteForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('q-name').value.trim();
+            const phone = document.getElementById('q-phone').value.trim();
+            const city = document.getElementById('q-city').value;
+            const type = document.getElementById('q-type').value;
+            const size = document.getElementById('q-size').value;
+            const notes = document.getElementById('q-notes').value.trim();
+            const errEl = document.getElementById('form-error');
+
+            if (name.length < 2) {
+              errEl.textContent = 'Please enter your full name.';
+              errEl.classList.remove('hidden');
+              return;
+            }
+            const cleanedDigits = phone.replace(/[^0-9]/g, '');
+            if (cleanedDigits.length < 10) {
+              errEl.textContent = 'Please enter a valid Pakistani phone or WhatsApp number (e.g., 0300-1234567).';
+              errEl.classList.remove('hidden');
+              return;
+            }
+            errEl.classList.add('hidden');
+
+            const refId = 'APS-' + String(Math.floor(10000 + Math.random() * 90000));
+            const waMessage = [
+              `Assalam-o-Alaikum Amir Power Solution (${refId})`,
+              `• Name: ${name}`,
+              `• Phone: ${phone}`,
+              `• City: ${city}`,
+              `• System Type: ${type}`,
+              `• Capacity: ${size}`,
+              notes ? `• Details: ${notes}` : '',
+            ]
+              .filter(Boolean)
+              .join('\n');
+
+            const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
+
+            document.getElementById('conf-ref').textContent = refId;
+            document.getElementById('conf-summary').textContent = `${name} (${city}) — ${size} · ${type}. Click below if WhatsApp did not open automatically.`;
+            document.getElementById('conf-wa-link').href = waUrl;
+            document.getElementById('form-confirmation').classList.remove('hidden');
+
+            // Trigger WhatsApp window safely without window.alert/unhandled blocks
+            const link = document.createElement('a');
+            link.href = waUrl;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+          });
+
+          // Privacy Policy Modal
+          const privacyModal = document.getElementById('privacy-modal');
+          const closeModal = () => privacyModal.classList.add('hidden');
+          document.getElementById('privacy-open-btn').addEventListener('click', () => privacyModal.classList.remove('hidden'));
+          document.getElementById('privacy-close-btn').addEventListener('click', closeModal);
+          document.getElementById('privacy-done-btn').addEventListener('click', closeModal);
+          privacyModal.addEventListener('click', (e) => {
+            if (e.target === privacyModal) closeModal();
+          });
+
+          // Initial Render
+          renderCatalog();
+          updateCalculator();
+        });
+      })();
+    </script>
+  </body>
+</html>
